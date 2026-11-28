@@ -88,6 +88,7 @@
 ## ブログ
 | タイトル | 検証用コード |
 | --- | --- |
+| [Azure Files 間のデータ同期ができるようになったので触ってみた](https://qiita.com/iboy/items/bf39c22f2337deeaf439) | [ソース](https://github.com/yiwasaki/iboy-blog-src/tree/main/src/storage_mover_file) |
 | [VM の構成管理を自動化したい！ Azure のマシンの構成を Azure Policy で適用してみた](https://qiita.com/iboy/items/4a56dcab3f3d2d718648) | - |
 | [VM の構成管理を実現したい！ Azure のマシンの構成を使ってみた](https://qiita.com/iboy/items/23050c265ac9e6e21a1c) | [ソース](https://github.com/yiwasaki/iboy-blog-src/tree/main/src/guest_configuration) |
 | [Microsoft Entra ID Join した Azure VM に対して Remote Desktop 接続する際の方法と注意点](https://qiita.com/iboy/items/ca030fd3999a2cae7ba3) | - |
