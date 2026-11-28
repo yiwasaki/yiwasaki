@@ -38,6 +38,11 @@
 | 2020-09-21 | [Azure Administrator Associate](https://learn.microsoft.com/ja-jp/credentials/certifications/azure-administrator/) |
 | 2020-07-17 | [Azure Fundamentals](https://learn.microsoft.com/ja-jp/credentials/certifications/azure-fundamentals/) |
 
+### Microsoft 認定資格
+| 認定日 | 資格名 |
+| --- | --- |
+| 2026-11-27 | [Claude Certified Developer - Foundations](https://www.credly.com/badges/9c444857-50b2-48ca-832f-f7a63b108217/linked_in_profile)
+
 ## 外部登壇
 ### 今後の登壇予定
 | 日付 | イベント名 | コミュニティ | タイトル |
@@ -46,14 +51,14 @@
 ### 今後の主催イベント
 | 日付 | イベント名 | コミュニティ | 
 | --- | --- | --- | 
+| 2026-12-14 | [YonaYona Infra Night](https://yonayona.connpass.com/event/413235/) | [YonaYona Azure Club](https://yonayona.connpass.com/) | 
 | 2026-12-03 | [YonaYona Special Night with James Montemagno](https://yonayona.connpass.com/event/408643/) | [YonaYona Azure Club](https://yonayona.connpass.com/) | 
-| 2026-11-26 | [YonaYona Ignite ＆ Universe Night](https://yonayona.connpass.com/event/411879/) | [YonaYona Azure Club](https://yonayona.connpass.com/) | 
-| 2026-11-13 | [YonaYona Beginner Talk Night](https://yonayona.connpass.com/event/410647/) | [YonaYona Azure Club](https://yonayona.connpass.com/) | 
 
 
 ### これまでの登壇
 | 日付 | イベント名 | コミュニティ | タイトル | 資料 |
 | --- | --- | --- | --- | --- |
+| 2026-11-09 | ★ [YonaYona Ignite ＆ Universe Night](https://yonayona.connpass.com/event/411879/) | [YonaYona Azure Club](https://yonayona.connpass.com/) | GitHub Universe の話 + Microsoft Igniteの話 | - |
 | 2026-10-09 | ★ [YonaAz × GH-CUG コラボ会 - GitHub Copilot Night](https://yonayona.connpass.com/event/407635/) | [YonaYona Azure Club](https://yonayona.connpass.com/) | GitHub Copilot App はいいぞー |[資料](https://www.docswell.com/s/iboy/Z7NM8N-yonaaz23) |
 | 2026-10-03 | [Japan Azure User Group 16周年イベント](https://jazug.connpass.com/event/404770/) | [JAZUG (Japan Azure User Group)](https://jazug.connpass.com/) | Group Policy? Intune? Azure VM の構成管理に使えるその他の手段 | [資料](https://www.docswell.com/s/iboy/ZE17W8-jazug16)|
 | 2026-09-10 | ★[YonaYona Storage Night](https://sukiyanenazure.connpass.com/event/400073/) | [YonaYona Azure Club](https://yonayona.connpass.com/) | Files？Filesync？クラウドでファイルサーバを構築する際の選択肢を知ろう | [資料](https://www.docswell.com/s/iboy/53JYPM-yonaaz21) |
@@ -70,6 +75,7 @@
 ### これまでのコミュニティイベント運営
 | 日付 | イベント名 | コミュニティ | 
 | --- | --- | --- | 
+| 2026-11-13 | [YonaYona Beginner Talk Night](https://yonayona.connpass.com/event/410647/) | [YonaYona Azure Club](https://yonayona.connpass.com/) | 
 | 2026-10-09 | [YonaYona Fabric & AI Night](https://yonayona.connpass.com/event/406376/) | [YonaYona Azure Club](https://yonayona.connpass.com/) | 
 | 2026-09-26 | [Microsoft Entra ID を触って学ぶ セキュリティ 実践ハンズオン in Tokyo](https://yonayona.connpass.com/event/396158/) | [YonaYona Azure Club](https://yonayona.connpass.com/) | 
 |2026-08-27|[【YonaAz in 大阪】 AI × VDI Meetup](https://yonayona.connpass.com/event/397871/)|[YonaYona Azure Club](https://yonayona.connpass.com/)|
