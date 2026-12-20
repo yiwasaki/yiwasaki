@@ -38,26 +38,30 @@
 | 2020-09-21 | [Azure Administrator Associate](https://learn.microsoft.com/ja-jp/credentials/certifications/azure-administrator/) |
 | 2020-07-17 | [Azure Fundamentals](https://learn.microsoft.com/ja-jp/credentials/certifications/azure-fundamentals/) |
 
-### Microsoft 認定資格
+### Anthropic 認定資格
 | 認定日 | 資格名 |
 | --- | --- |
+| 2026-12-04 | [Claude Certified Associate - Foundations](https://www.credly.com/badges/949c0d52-355e-4ac0-831c-05c694361144/linked_in_profile)
 | 2026-11-27 | [Claude Certified Developer - Foundations](https://www.credly.com/badges/9c444857-50b2-48ca-832f-f7a63b108217/linked_in_profile)
 
 ## 外部登壇
 ### 今後の登壇予定
 | 日付 | イベント名 | コミュニティ | タイトル |
 | --- | --- | --- | --- | 
+| 2026-12-23 | [Growth Builders Hub #2 超re:Cap LT大会 AWS・Microsoft！](https://trainocate.connpass.com/event/411406/) | [トレノケート株式会社](https://trainocate.connpass.com/) | Azureのインフラ関係のUpdateに触ってみる|
+| 2026-12-25 | [すきやねん Azure!! #45](https://sukiyanenazure.connpass.com/event/411185/) | [すきやねんAzure!!](https://sukiyanenazure.connpass.com/) | Azure Resource Manager MCP 知ってますか？|
+
 
 ### 今後の主催イベント
 | 日付 | イベント名 | コミュニティ | 
 | --- | --- | --- | 
-| 2026-12-14 | [YonaYona Infra Night](https://yonayona.connpass.com/event/413235/) | [YonaYona Azure Club](https://yonayona.connpass.com/) | 
-| 2026-12-03 | [YonaYona Special Night with James Montemagno](https://yonayona.connpass.com/event/408643/) | [YonaYona Azure Club](https://yonayona.connpass.com/) | 
-
+| 2026-12-14 | [YonaYona 2026年を振り返る会](https://yonayona.connpass.com/event/414933/) | [YonaYona Azure Club](https://yonayona.connpass.com/) | 
 
 ### これまでの登壇
 | 日付 | イベント名 | コミュニティ | タイトル | 資料 |
 | --- | --- | --- | --- | --- |
+| 2026-12-14 | [YonaYona Infra Night](https://yonayona.connpass.com/event/413235/) | [YonaYona Azure Club](https://yonayona.connpass.com/) | 
+| 2026-12-03 | [YonaYona Special Night with James Montemagno](https://yonayona.connpass.com/event/408643/) | [YonaYona Azure Club](https://yonayona.connpass.com/) | 
 | 2026-11-09 | ★ [YonaYona Ignite ＆ Universe Night](https://yonayona.connpass.com/event/411879/) | [YonaYona Azure Club](https://yonayona.connpass.com/) | GitHub Universe の話 + Microsoft Igniteの話 | - |
 | 2026-10-09 | ★ [YonaAz × GH-CUG コラボ会 - GitHub Copilot Night](https://yonayona.connpass.com/event/407635/) | [YonaYona Azure Club](https://yonayona.connpass.com/) | GitHub Copilot App はいいぞー |[資料](https://www.docswell.com/s/iboy/Z7NM8N-yonaaz23) |
 | 2026-10-03 | [Japan Azure User Group 16周年イベント](https://jazug.connpass.com/event/404770/) | [JAZUG (Japan Azure User Group)](https://jazug.connpass.com/) | Group Policy? Intune? Azure VM の構成管理に使えるその他の手段 | [資料](https://www.docswell.com/s/iboy/ZE17W8-jazug16)|
