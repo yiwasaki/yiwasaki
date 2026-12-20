@@ -60,8 +60,6 @@
 ### これまでの登壇
 | 日付 | イベント名 | コミュニティ | タイトル | 資料 |
 | --- | --- | --- | --- | --- |
-| 2026-12-14 | [YonaYona Infra Night](https://yonayona.connpass.com/event/413235/) | [YonaYona Azure Club](https://yonayona.connpass.com/) | 
-| 2026-12-03 | [YonaYona Special Night with James Montemagno](https://yonayona.connpass.com/event/408643/) | [YonaYona Azure Club](https://yonayona.connpass.com/) | 
 | 2026-11-09 | ★ [YonaYona Ignite ＆ Universe Night](https://yonayona.connpass.com/event/411879/) | [YonaYona Azure Club](https://yonayona.connpass.com/) | GitHub Universe の話 + Microsoft Igniteの話 | - |
 | 2026-10-09 | ★ [YonaAz × GH-CUG コラボ会 - GitHub Copilot Night](https://yonayona.connpass.com/event/407635/) | [YonaYona Azure Club](https://yonayona.connpass.com/) | GitHub Copilot App はいいぞー |[資料](https://www.docswell.com/s/iboy/Z7NM8N-yonaaz23) |
 | 2026-10-03 | [Japan Azure User Group 16周年イベント](https://jazug.connpass.com/event/404770/) | [JAZUG (Japan Azure User Group)](https://jazug.connpass.com/) | Group Policy? Intune? Azure VM の構成管理に使えるその他の手段 | [資料](https://www.docswell.com/s/iboy/ZE17W8-jazug16)|
@@ -79,6 +77,8 @@
 ### これまでのコミュニティイベント運営
 | 日付 | イベント名 | コミュニティ | 
 | --- | --- | --- | 
+| 2026-12-14 | [YonaYona Infra Night](https://yonayona.connpass.com/event/413235/) | [YonaYona Azure Club](https://yonayona.connpass.com/) | 
+| 2026-12-03 | [YonaYona Special Night with James Montemagno](https://yonayona.connpass.com/event/408643/) | [YonaYona Azure Club](https://yonayona.connpass.com/) | 
 | 2026-11-13 | [YonaYona Beginner Talk Night](https://yonayona.connpass.com/event/410647/) | [YonaYona Azure Club](https://yonayona.connpass.com/) | 
 | 2026-10-09 | [YonaYona Fabric & AI Night](https://yonayona.connpass.com/event/406376/) | [YonaYona Azure Club](https://yonayona.connpass.com/) | 
 | 2026-09-26 | [Microsoft Entra ID を触って学ぶ セキュリティ 実践ハンズオン in Tokyo](https://yonayona.connpass.com/event/396158/) | [YonaYona Azure Club](https://yonayona.connpass.com/) | 
